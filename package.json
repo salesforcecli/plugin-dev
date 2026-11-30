@@ -23,7 +23,7 @@
     "graphology-types": "^0.24.7",
     "js-yaml": "^4.3.2",
     "lodash.defaultsdeep": "^4.6.1",
-    "proxy-agent": "^6.4.0",
+    "proxy-agent": "^8.0.3",
     "replace-in-file": "^6.3.2",
     "shelljs": "^0.8.5",
     "yarn-deduplicate": "^6.0.2"
