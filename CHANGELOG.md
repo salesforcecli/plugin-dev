@@ -1,3 +1,10 @@
+## [2.5.20](https://github.com/salesforcecli/plugin-dev/compare/2.5.19...2.5.20) (2026-12-01)
+
+### Bug Fixes
+
+- bump command-ref and testkit to latest ([7f63f42](https://github.com/salesforcecli/plugin-dev/commit/7f63f42f93dbf5088408baca9e7a2444778fa1fa))
+- bump proxy-agent to v8 ([639b61f](https://github.com/salesforcecli/plugin-dev/commit/639b61ffd5a0147bee6e77c6caaf2ff0769df5cb))
+
 ## [2.5.19](https://github.com/salesforcecli/plugin-dev/compare/2.5.18...2.5.19) (2026-11-03)
 
 ### Bug Fixes
