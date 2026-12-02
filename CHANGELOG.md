@@ -1,3 +1,9 @@
+## [2.5.23](https://github.com/salesforcecli/plugin-dev/compare/2.5.22...2.5.23) (2026-12-02)
+
+### Bug Fixes
+
+- **deps:** bump @babel/core from 7.25.2 to 7.29.16 ([70c0731](https://github.com/salesforcecli/plugin-dev/commit/70c0731109e0b2a51b4c99165c14b70eacedb339))
+
 ## [2.5.22](https://github.com/salesforcecli/plugin-dev/compare/2.5.21...2.5.22) (2026-12-02)
 
 ### Bug Fixes
