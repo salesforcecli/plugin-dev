@@ -1,3 +1,9 @@
+## [2.5.24](https://github.com/salesforcecli/plugin-dev/compare/2.5.23...2.5.24) (2026-12-02)
+
+### Bug Fixes
+
+- **deps:** bump js-yaml from 3.14.1 to 3.15.2 ([b1ad19a](https://github.com/salesforcecli/plugin-dev/commit/b1ad19a3ca843b761b6cc516e2f8871fa122ce68))
+
 ## [2.5.23](https://github.com/salesforcecli/plugin-dev/compare/2.5.22...2.5.23) (2026-12-02)
 
 ### Bug Fixes
