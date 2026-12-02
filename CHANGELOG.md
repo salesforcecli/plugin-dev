@@ -1,3 +1,9 @@
+## [2.5.22](https://github.com/salesforcecli/plugin-dev/compare/2.5.21...2.5.22) (2026-12-02)
+
+### Bug Fixes
+
+- **deps:** bump lodash from 4.17.21 to 4.18.1 ([f20ce5f](https://github.com/salesforcecli/plugin-dev/commit/f20ce5fbb5960fb87d16046afb57f68f0c7aabce))
+
 ## [2.5.21](https://github.com/salesforcecli/plugin-dev/compare/2.5.20...2.5.21) (2026-12-02)
 
 ### Bug Fixes
