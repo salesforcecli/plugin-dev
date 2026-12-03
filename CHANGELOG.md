@@ -1,3 +1,9 @@
+## [2.5.26](https://github.com/salesforcecli/plugin-dev/compare/2.5.25...2.5.26) (2026-12-03)
+
+### Bug Fixes
+
+- **deps:** bump brace-expansion from 1.1.11 to 1.1.22 ([dd11d26](https://github.com/salesforcecli/plugin-dev/commit/dd11d263c68f4b08fc67d182211850f7cc6aa457))
+
 ## [2.5.25](https://github.com/salesforcecli/plugin-dev/compare/2.5.24...2.5.25) (2026-12-03)
 
 ### Bug Fixes
