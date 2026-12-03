@@ -1,3 +1,9 @@
+## [2.5.27](https://github.com/salesforcecli/plugin-dev/compare/2.5.26...2.5.27) (2026-12-03)
+
+### Bug Fixes
+
+- **deps:** bump zod from 4.4.3 to 4.6.7 ([e3c59ae](https://github.com/salesforcecli/plugin-dev/commit/e3c59ae34316b56eb3d12fb47c819dd6aa70e6b2))
+
 ## [2.5.26](https://github.com/salesforcecli/plugin-dev/compare/2.5.25...2.5.26) (2026-12-03)
 
 ### Bug Fixes
