@@ -1,3 +1,9 @@
+## [2.5.28](https://github.com/salesforcecli/plugin-dev/compare/2.5.27...2.5.28) (2026-12-16)
+
+### Bug Fixes
+
+- **deps:** bump semver from 5.7.2 to 5.7.3 ([e5d930c](https://github.com/salesforcecli/plugin-dev/commit/e5d930c403baee490dec24ee29e4a174d603833e))
+
 ## [2.5.27](https://github.com/salesforcecli/plugin-dev/compare/2.5.26...2.5.27) (2026-12-03)
 
 ### Bug Fixes
